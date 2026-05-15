@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Akshata Deshpande Portfolio</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+            font-family:Georgia, serif;
+        }
+
+        body{
+            background:#fa1be7;
+            color:#2c1d18;
+            line-height:1.7;
+        }
+
+
+        nav{
+            width:100%;
+            padding:25px 80px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background:#f8f4ef;
+            position:sticky;
+            top:0;
+            z-index:1000;
+            border-bottom:1px solid #e6ddd2;
+        }
+
+        .logo{
+            font-size:32px;
+            letter-spacing:2px;
+        }
+
+        nav ul{
+            display:flex;
+            gap:40px;
+            list-style:none;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:#5a463d;
+            font-size:14px;
+            letter-spacing:2px;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:black;
+        }
+
+        section{
+            padding:100px 12%;
+        }
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+        }
+
+        .hero h1{
+            font-size:110px;
+            line-height:1;
+            margin-bottom:20px;
+            font-weight:400;
+        }
+
+        .hero p{
+            font-size:22px;
+            color:#6b5a52;
+            margin-bottom:20px;
+            letter-spacing:2px;
+        }
+
+        .hero-desc{
+            width:700px;
+            max-width:100%;
+            font-size:20px;
+            color:#7a6b63;
+        }
+
+        .btn{
+            margin-top:40px;
+            display:inline-block;
+            background:#1e120d;
+            color:white;
+            padding:18px 40px;
+            text-decoration:none;
+            border-radius:4px;
+            letter-spacing:2px;
+            transition:0.3s;
+            width:fit-content;
+        }
+
+        .btn:hover{
+            background:#3a241b;
+        }
+
+        .section-title{
+            font-size:60px;
+            margin-bottom:50px;
+            font-weight:400;
+        }
+
+        .about-box,
+        .education-card,
+        .project,
+        .contact-box,
+        .skill-card{
+            background:white;
+            border-radius:10px;
+            box-shadow:0 8px 20px rgba(0,0,0,0.05);
+        }
+
+        .about-box{
+            padding:50px;
+        }
+
+        .about-box p{
+            font-size:20px;
+            color:#6e5f57;
+        }
+
+        .education-card{
+            padding:40px;
+            margin-bottom:30px;
+        }
+
+        .education-card h3{
+            margin-bottom:10px;
+            font-size:32px;
+            font-weight:400;
+        }
+
+        .education-card p{
+            color:#6d5f58;
+            font-size:18px;
+        }
+
+        .skills{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+            gap:25px;
+        }
+
+        .skill-card{
+            padding:35px;
+            text-align:center;
+            font-size:22px;
+        }
+
+        .project{
+            padding:40px;
+            margin-bottom:35px;
+        }
+
+        .project h3{
+            margin-bottom:20px;
+            font-size:32px;
+            font-weight:400;
+        }
+
+        .project img{
+            width:350px;
+            max-width:100%;
+            border-radius:10px;
+            margin-bottom:25px;
+        }
+
+        .project p{
+            color:#6b5d56;
+            font-size:19px;
+        }
+
+        .contact-box{
+            padding:50px;
+        }
+
+        .contact-box p{
+            font-size:22px;
+            margin-bottom:20px;
+            color:#5f5149;
+        }
+
+        footer{
+            text-align:center;
+            padding:40px;
+            color:#7a6b63;
+        }
+
+        @media(max-width:900px){
+
+            nav{
+                padding:20px 30px;
+                flex-direction:column;
+                gap:20px;
+            }
+
+            nav ul{
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:20px;
+            }
+
+            .hero h1{
+                font-size:70px;
+            }
+
+            .section-title{
+                font-size:45px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">Portfolio</div>
+
+        <ul>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#education">EDUCATION</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#work">WORK</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- HOME -->
+
+    <section class="hero" id="home">
+
+        <p>WELCOME TO MY WORLD ✨</p>
+
+        <h1>
+            Hi, I'm Akshata <br>
+            Deshpande
+        </h1>
+
+        <div class="hero-desc">
+
+            First year ENTC student at MIT Academy of Engineering —
+            combining electronics with curiosity, code, and the cosmos.
+
+        </div>
+
+        <a href="#work" class="btn">EXPLORE MY WORK ↓</a>
+
+    </section>
+
+    <!-- ABOUT -->
+     <div class="about-image-wrap">
+        <div class="profile-photo-wrap">
+
+          <img src="me.jpeg" alt="Akshata Deshpande"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="profile-placeholder" style="display:none">
+            <span>🖼️</span>
+            <p>Photo goes here</p>
+          </div>
+
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-box">
+
+            <p>
+
+                I am a First year ENTC student at MIT Academy of Engineering, Pune.
+                I enjoy coding, designing, and building creative tech projects.
+                My goal is to combine electronics with innovative ideas.
+                I am also an amateur astronomer looking forward to making a career
+                in the field of astronomy.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-card">
+
+            <h3>B.Tech in Electronics & Telecommunication Engineering</h3>
+
+            <p>
+
+                MIT Academy of Engineering, Pune <br><br>
+
+                First year student exploring embedded systems,
+                electronics fundamentals, coding, and astronomy projects.
+
+            </p>
+
+        </div>
+
+        <div class="education-card">
+
+            <h3>Higher Secondary Certificate (HSC)</h3>
+
+            <p>
+
+                MIT Arts, Commerce & Science College, Pune <br><br>
+
+                Focused on Physics, Chemistry and Mathematics.
+
+            </p>
+
+        </div>
+
+        <div class="education-card">
+
+            <h3>Secondary School Certificate (SSC)</h3>
+
+            <p>
+
+                Motilal Talera English Medium School, Pune
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill-card">Python, C, and web technologies</div>
+            <div class="skill-card">English, Hindi, Marathi, German, French.</div>
+            <div class="skill-card">Capturing stunning images of celestial bodies</div>
+            <div class="skill-card">Creating animations and game prototypes</div>
+            
+
+        </div>
+
+    </section>
+
+    <!-- WORK -->
+
+    <section id="work">
+
+        <h2 class="section-title">My Work</h2>
+
+        <!-- PROJECT 1 -->
+
+        <div class="project">
+
+            <h3>Light Activated Alarm Circuit</h3>
+
+            <img src="C:\Users\aksha\OneDrive\Desktop\pro1.jpeg" alt="Project 1">
+
+            <p>
+
+                Designed and built a light activated alarm circuit using components
+                such as an LDR sensor, buzzer, resistor network, transistor, LED,
+                and battery supply. The system detects changes in light intensity
+                and activates the buzzer accordingly.
+
+            </p>
+
+        </div>
+
+        <!-- PROJECT 2 -->
+
+        <div class="project">
+
+            <h3>Arduino Display & Sensor System</h3>
+
+            <img src="C:\Users\aksha\OneDrive\Desktop\pro2.jpeg" alt="Project 2">
+
+            <p>
+
+                Developed an Arduino-based electronics project integrating sensors,
+                OLED display communication, and hardware interfacing.
+                This project improved practical understanding of embedded systems,
+                circuit connections, and real-time hardware interaction.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-box">
+
+            <p><strong>Email:</strong> akshata.a.deshpande@gmail.com</p>
+
+            <p><strong>LinkedIn:</strong> Akshata Akshay Deshpande</p>
+
+          
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © 2026 Akshata Deshpande Portfolio
+
+    </footer>
+
+</body>
+
+</html>
